@@ -1,8 +1,8 @@
 ##  Especificación
 
 ### Casos de Uso
-* [Caso de Uso 1: Estudio de Mercado](https://github.com/CiudadesAbiertas/vocab-comercio-censo-locales/wiki/Caso-de-uso-1:--Estudio-de-mercado)
-* [Caso de Uso 2: Estudio de locales comerciales vacíos](https://github.com/CiudadesAbiertas/vocab-comercio-censo-locales/wiki/Caso-de-Uso-2:-Estudio-de-locales-comerciales-vac%C3%ADos)
+* [Caso de Uso 1: Estudio de Mercado](https://github.com/CiudadesAbiertas/vocab-comercio-censo-locales/wiki/Caso-de-uso-1)
+* [Caso de Uso 2: Estudio de locales comerciales vacíos](https://github.com/CiudadesAbiertas/vocab-comercio-censo-locales/wiki/Caso-de-Uso-2)
 * [Historias de Usuario](https://github.com/CiudadesAbiertas/vocab-comercio-censo-locales/wiki/Historias-de-Usuario)
 
 #### Requisitos
